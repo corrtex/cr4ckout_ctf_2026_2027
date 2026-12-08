@@ -15,7 +15,7 @@ Each challenge folder has its own `README.md` with the description, the files gi
     docker compose up -d
     nc localhost 2000
 
-Flag format: `cr4ckout{...}`
+Flag format: `cr4ckout{...}`.
 
 ## Author
 
