@@ -1,0 +1,5 @@
+Now armed with deeper access, the machines are siphoning classified files from our secondary gateway—parse Tank’s isolated web logs to recover what they extracted before we cut the hardline.
+
+nc <host> <port>
+
+**Author: cortex**

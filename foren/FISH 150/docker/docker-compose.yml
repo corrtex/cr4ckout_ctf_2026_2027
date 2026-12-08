@@ -1,0 +1,8 @@
+version: "3"
+services:
+  app:
+    build: .
+    container_name: anal     # unique per challenge
+    ports:
+      - "2005:8998"                # host:container
+    read_only: true

@@ -1,0 +1,5 @@
+MD5: 84c82835a5d21bbcf75a61706d8ab549
+
+Use this hash on online threat intel platforms to complete the task questions and get your flag.
+
+**Author: cortex**

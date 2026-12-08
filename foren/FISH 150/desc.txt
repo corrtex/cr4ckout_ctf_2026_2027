@@ -1,0 +1,5 @@
+Finance received an email this morning that looks like it came from the accounts team. Something about it doesn’t add up. Open the attached email file and work out whether it’s legitimate.
+
+nc <host> <port>
+
+**Author: cortex**

@@ -1,0 +1,3 @@
+Here is the Hash of a real ransomware. The answers are all public, so Google is allowed. The challenge is finding them and checking they match the hash.
+
+**Author: cortex**

@@ -1,0 +1,6 @@
+# Riddle Me This: only handout.zip is published (it already contains these)
+/foren/riddle me this 300/gotham_grid_override.raw
+/foren/riddle me this 300/riddle_me_this.jpg
+# Exodia: only the handout cards are published
+/misc/Exodia 300/task/
+__pycache__/

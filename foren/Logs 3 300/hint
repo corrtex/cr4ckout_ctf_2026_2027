@@ -1,0 +1,21 @@
+Hint 1 (Cron User): Search the logs for CRON[...] and look at the username mentioned right inside the parentheses (session opened for user ...).
+
+Hint 2 (Hostname): Look at the repeating machine identifier text that appears on every single log line right after the timestamp.
+
+Hint 3 (Successful User): Search for the line containing Accepted password for .... Who successfully logged in?
+
+Hint 4 (Login IP): In that same "Accepted password" log line, find the from [IP] portion.
+
+Hint 5 (Login Port): Look right after the IP address in that successful login line for the word port.
+
+Hint 6 (Brute-Force IP): Look at the repeated authentication failure logs starting around 06:31:31. What external IP address is listed as rhost=?
+
+Hint 7 (First Invalid User): Look at the very first Invalid user ... log line in the brute-force sequence.
+
+Hint 8 (Alternative User): Scan a bit further down the logs where it stops saying "Invalid user" and starts failing for a real system username (hint: it's a user associated with backups).
+
+Hint 9 (SSH Port): Look at the error message involving MaxStartups where it mentions a local IP and a port number (on [...]:...). What is the standard port for SSH?
+
+Hint 10 (Date): Look at the very first three words of the timestamp at the start of every log entry.
+
+

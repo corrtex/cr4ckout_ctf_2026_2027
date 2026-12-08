@@ -1,0 +1,8 @@
+version: "3"
+services:
+  app:
+    build: .
+    container_name: log0     # unique per challenge
+    ports:
+      - "2000:8998"                # host:container
+    read_only: true

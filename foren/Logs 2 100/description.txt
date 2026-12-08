@@ -1,0 +1,5 @@
+Following that first probe, an intruder used URL-encoded separators to find and abuse a misconfigured SUID binary—analyze Tank’s diagnostics log stream to see how they popped root.
+
+nc <host> <port>
+
+**Author: cortex**

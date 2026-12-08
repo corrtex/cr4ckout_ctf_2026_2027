@@ -1,0 +1,7 @@
+Put on your shades and trace the machines' initial footprint in Tank’s intercepted data stream to answer the operator's questions and clear your first simulation..
+
+nc <host> <port>
+
+**Author: cortex**
+
+

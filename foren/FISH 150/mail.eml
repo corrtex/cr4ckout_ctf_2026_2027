@@ -1,0 +1,48 @@
+From: "Accounts Payab1e" <ap@acme-finance.test>
+To: finance.clerk@acme.test
+Reply-To: pay.verify@mail-ops.test
+Return-Path: <bounce@mail-ops.test>
+Subject: Re: Q4 invoice (2nd notice)
+Date: Tue, 03 Nov 2026 09:14:22 +0000
+Message-ID: <179513007662.292.2442792730356183266@mail-ops.test>
+Received: from mx.acme.test (mx.acme.test [10.20.0.5]) by mail-gw.acme.test
+ with ESMTPS; Tue, 03 Nov 2026 09:14:24 +0000
+Received: from relay.bulkmail-hub.test (relay.bulkmail-hub.test
+ [198.51.100.9]) by mx.acme.test with ESMTP; Tue, 03 Nov 2026 09:14:23 +0000
+Received: from mail-ops.test ([203.0.113.45]) by relay.bulkmail-hub.test with
+ ESMTP; Tue, 03 Nov 2026 09:14:21 +0000
+Authentication-Results: mx.acme.test; spf=softfail
+ smtp.mailfrom=mail-ops.test; dkim=pass header.d=mail-ops.test; dmarc=fail
+ header.from=acme-finance.test
+DKIM-Signature: v=1; a=rsa-sha256; d=mail-ops.test; s=mail;
+ h=from:subject:date; bh=ZmFrZQ==; b=ZmFrZQ==
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8635510620152692870=="
+
+--===============8635510620152692870==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi,
+
+The Q4 invoice is attached. Open it with the password: acme-q4-7741
+
+Please confirm payment details before Friday.
+
+Our portal: https://acme-finance.test/billing
+
+--===============8635510620152692870==
+Content-Type: application/zip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_Q4_2026.zip"
+MIME-Version: 1.0
+
+UEsDBBQACQAIANIBdF2obvsytwAAAOgAAAAUABwASW52b2ljZV9RNF8yMDI2Lmh0bWxVVAkAA9yC
+/2rcgv9qdXgLAAEEAAAAAAQAAAAAHlZSep+n7UvdKuTHCy+baio9CX284fiy2zoTFbMEw22mrS1T
+uUI59egsen53OaQDor0H4l94u21jYVDODBVPqdz4lbzA41VhhU77WX62EhmDfEhD93BQv9ax6l+S
+/KOUDiImZDaHFZTmwxwiOXfWitwKtWS4e6jlPZFGG2AauXcNH0BGz5uYiiFliEPtKPQEAvgbT9hh
+LGYPKDkrt3/qDVMZKEqtS8nEV3atVQdoFXehlZLpcubkUEsHCKhu+zK3AAAA6AAAAFBLAQIeAxQA
+CQAIANIBdF2obvsytwAAAOgAAAAUABgAAAAAAAEAAACkgQAAAABJbnZvaWNlX1E0XzIwMjYuaHRt
+bFVUBQAD3IL/anV4CwABBAAAAAAEAAAAAFBLBQYAAAAAAQABAFoAAAAVAQAAAAA=
+
+--===============8635510620152692870==--
